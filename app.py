@@ -7,7 +7,7 @@ from elephante_python.elephante_python_stack import ElephantePythonStack
 
 
 app = cdk.App()
-ElephantePythonStack(app, "ElephantePythonStack",
+ElephantePythonStack(app, "ElephantePythonStack", 
     # If you don't specify 'env', this stack will be environment-agnostic.
     # Account/Region-dependent features and context lookups will not work,
     # but a single synthesized template can be deployed anywhere.
